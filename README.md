@@ -101,7 +101,7 @@ blockquotes retain their block structure.
 
 This is not yet a claim of perfect RTL support. Inline emphasis/link styling is simplified
 in RTL mode, and terminal emulators differ in their shaping, BiDi, and cell-width behavior.
-See [docs/rtl-design.md](docs/rtl-design.md) for the current design and limitations.
+See [docs/rtl-design.md](shell-md/docs/rtl-design.md) for the current design and limitations.
 
 ## Development
 
