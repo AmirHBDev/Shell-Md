@@ -1,0 +1,54 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "shell-md"
+version = "0.1.0"
+description = "A cross-platform Markdown viewer for the terminal, with Persian-first RTL support."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Shell-Md Contributors" }]
+keywords = ["markdown", "terminal", "cli", "tui", "rtl", "persian"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Text Processing :: Markup :: Markdown",
+]
+dependencies = [
+  "rich>=13.9",
+  "textual>=0.80",
+  "typer>=0.12",
+  "markdown-it-py>=3.0",
+  "Pygments>=2.18",
+  "python-bidi>=0.6",
+  "arabic-reshaper>=3.0",
+  "wcwidth>=0.2.13",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.8", "mypy>=1.13"]
+
+[project.scripts]
+shell-md = "shell_md.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/shell_md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
