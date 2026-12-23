@@ -4,7 +4,7 @@
 
 Shell-Md is a cross-platform Markdown viewer for Linux, Windows, and macOS. Persian and
 other right-to-left languages are a core design goal—not an afterthought. Read the
-[Persian documentation](README.fa.md) as well.
+[Persian documentation](README_fa.md) as well.
 
 > **Version 0.1.0 · Alpha.** The CLI renderer and first interactive browser are in place.
 > Persian/RTL rendering is experimental and needs more testing across terminal emulators.
